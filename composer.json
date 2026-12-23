@@ -1,0 +1,25 @@
+{
+    "name": "easysendsms/laravel-notification-channel",
+    "description": "Send SMS notifications in Laravel through the easysendsms REST API.",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://www.easysendsms.com/",
+    "keywords": ["laravel", "notifications", "sms", "sms-api", "sms-gateway", "easysendsms"],
+    "authors": [{"name": "easysendsms", "email": "support@easysendsms.com", "homepage": "https://www.easysendsms.com/"}],
+    "require": {
+        "php": "^8.3",
+        "ext-mbstring": "*",
+        "illuminate/http": "^12.0 || ^13.0",
+        "illuminate/notifications": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": {"psr-4": {"EasySendSms\\Laravel\\": "src/"}},
+    "autoload-dev": {"psr-4": {"EasySendSms\\Laravel\\Tests\\": "tests/"}},
+    "extra": {"laravel": {"providers": ["EasySendSms\\Laravel\\EasySendSmsServiceProvider"]}},
+    "support": {"email": "support@easysendsms.com", "docs": "https://www.easysendsms.com/rest-api"},
+    "scripts": {"test": "phpunit"}
+}
